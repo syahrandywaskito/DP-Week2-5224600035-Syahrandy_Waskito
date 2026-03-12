@@ -34,3 +34,15 @@ Answer :
 3. Score dari pola bahan 
 4. Alchemy Point (Reward)
 
+### Reflection
+Quesion : 
+1. What is the invariant structure of your game?
+2. What parts are mutable?
+3. If you wanted to add a new feature, which class would change?
+4. if you changed the loop order, what would break?
+
+Answer :
+1. invariant struktur game saya yang paling utama adalah core loop dalam satu round game. 
+2. Bagian yang mutable adalah ingredient, point, score, dan input yang diinputkan oleh player
+3. fitur baru bisa diletakkan di AlchemyTable (Main system). Misalkan saya menambahkan fitur untuk membuang bahan di table saat salah pola itu bisa. 
+4. yang pertama akan rusak adalah ResolveSystem. Hal itu bisa terjadi karena ResolveSystem membutuhkan data yang berkaitan dengan proses sebelumnya. Semua logika gameplay ada di dalam bagian ResolveSystem
